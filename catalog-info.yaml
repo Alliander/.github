@@ -3,6 +3,6 @@ kind: Component
 metadata:
   name: github-public-readme
 spec:
-  owner: devx
+  owner: cds
   type: documentation
   lifecycle: maintenance
